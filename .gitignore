@@ -14,3 +14,7 @@
 !debug.keystore
 /app/release
 .kotlin/
+
+# qualinaut: local state and secrets
+.qlt/
+.env
